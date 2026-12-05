@@ -1,61 +1,67 @@
 {
-  "generated_at": "2026-12-04T04:35:10Z",
+  "generated_at": "2026-12-05T12:16:09Z",
   "login": "pansiluchethiya",
   "name": "Pansilu Chethiya",
   "bio": "A young, inspired developer whose hobby is creating random, fun projects. ",
-  "repositories": 8,
-  "original_repositories": 5,
+  "repositories": 9,
+  "original_repositories": 6,
   "forks": 3,
   "stars": 8,
   "starred_repositories": 8,
   "followers": 4,
   "following": 0,
-  "contributions": 188,
-  "commits": 146,
-  "pull_requests": 12,
+  "contributions": 195,
+  "commits": 151,
+  "pull_requests": 13,
   "issues": 2,
   "private_contributions": 17,
-  "current_streak": 0,
+  "current_streak": 1,
   "longest_streak": 4,
-  "active_days": 20,
-  "tracked_days": 370,
+  "active_days": 21,
+  "tracked_days": 371,
   "best_day": {
     "date": "2026-10-27",
     "count": 32
   },
   "top_language": "TypeScript",
-  "top_language_percent": 50.1,
-  "top_language_bytes": 1851540,
-  "total_language_bytes": 3693303,
+  "top_language_percent": 50.5,
+  "top_language_bytes": 2043419,
+  "total_language_bytes": 4047370,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 1851540,
-      "percent": 50.1,
+      "bytes": 2043419,
+      "percent": 50.5,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
       "bytes": 1056177,
-      "percent": 28.6,
+      "percent": 26.1,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
       "bytes": 383967,
-      "percent": 10.4,
+      "percent": 9.5,
       "color": "#3572A5"
     },
     {
       "name": "CSS",
-      "bytes": 286033,
-      "percent": 7.7,
+      "bytes": 295374,
+      "percent": 7.3,
       "color": "#663399"
     },
     {
+      "name": "Svelte",
+      "bytes": 152232,
+      "percent": 3.8,
+      "color": "#ff3e00"
+    },
+    {
       "name": "HTML",
-      "bytes": 96629,
-      "percent": 2.6,
+      "bytes": 97244,
+      "percent": 2.4,
       "color": "#e34c26"
     },
     {
@@ -69,15 +75,18 @@
       "bytes": 1446,
       "percent": 0.0,
       "color": "#701516"
-    },
-    {
-      "name": "Swift",
-      "bytes": 1239,
-      "percent": 0.0,
-      "color": "#F05138"
     }
   ],
   "public_repositories": [
+    {
+      "name": "Bitflix",
+      "description": "Bitflix V3 — cinematic streaming frontend (SvelteKit + Hono)",
+      "url": "https://github.com/pansiluchethiya/Bitflix",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updated_at": "2026-12-04T10:17:16Z"
+    },
     {
       "name": "pansiluchethiya",
       "description": "Profile README for @pansiluchethiya — cards, stats and content are regenerated automatically by GitHub Actions.",
@@ -152,10 +161,6 @@
     }
   ],
   "recent_activity": [
-    {
-      "date": "2026-11-05",
-      "count": 0
-    },
     {
       "date": "2026-11-06",
       "count": 14
@@ -270,6 +275,10 @@
     },
     {
       "date": "2026-12-04",
+      "count": 7
+    },
+    {
+      "date": "2026-12-05",
       "count": 0
     }
   ]
