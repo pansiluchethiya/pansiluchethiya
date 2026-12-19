@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="186" viewBox="0 0 860 186" role="img" aria-labelledby="factTitle factDesc">
   <title id="factTitle">Random fun fact</title>
-  <desc id="factDesc">Ariana Grande claimed that she would need two brains and six arms to produce her eighth album before announcing Petal.</desc>
+  <desc id="factDesc">South Korean footballer Ahn Jung-hwan&#x27;s contract with Italian club Perugia was cancelled after he scored the golden goal against Italy in a World Cup match.</desc>
   <rect width="860" height="186" rx="16" fill="#0d1117"/>
   <rect x="0.5" y="0.5" width="859" height="185" rx="15.5" fill="none" stroke="#30363d"/>
   <text x="28" y="46" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#3fb950">FUN FACT</text>
   <text x="832" y="46" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6e7681">rotates every hour</text>
   <line x1="28" y1="60" x2="832" y2="60" stroke="#21262d"/>
-  <text x="28" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#e6edf3">Ariana Grande claimed that she would need two brains and six arms to produce her eighth</text>
-<text x="28" y="129" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#e6edf3">album before announcing Petal.</text>
-  <text x="832" y="172" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6e7681">updated 18 Dec 2026 · 21:00 UTC</text>
+  <text x="28" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#e6edf3">South Korean footballer Ahn Jung-hwan&#x27;s contract with Italian club Perugia was cancelled</text>
+<text x="28" y="129" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#e6edf3">after he scored the golden goal against Italy in a World Cup match.</text>
+  <text x="832" y="172" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6e7681">updated 19 Dec 2026 · 01:00 UTC</text>
 </svg>
