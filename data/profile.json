@@ -1,67 +1,73 @@
 {
-  "generated_at": "2026-12-25T10:50:41Z",
+  "generated_at": "2026-12-26T10:21:02Z",
   "login": "pansiluchethiya",
   "name": "Pansilu Chethiya",
   "bio": "A young, inspired developer whose hobby is creating random, fun projects. ",
-  "repositories": 9,
-  "original_repositories": 6,
+  "repositories": 10,
+  "original_repositories": 7,
   "forks": 3,
   "stars": 8,
   "starred_repositories": 8,
   "followers": 5,
   "following": 0,
-  "contributions": 196,
-  "commits": 151,
-  "pull_requests": 13,
-  "issues": 2,
+  "contributions": 223,
+  "commits": 174,
+  "pull_requests": 15,
+  "issues": 3,
   "private_contributions": 18,
-  "current_streak": 0,
+  "current_streak": 1,
   "longest_streak": 4,
-  "active_days": 22,
-  "tracked_days": 370,
+  "active_days": 23,
+  "tracked_days": 371,
   "best_day": {
     "date": "2026-10-27",
     "count": 32
   },
   "top_language": "TypeScript",
-  "top_language_percent": 50.5,
+  "top_language_percent": 44.5,
   "top_language_bytes": 2043419,
-  "total_language_bytes": 4047370,
+  "total_language_bytes": 4590089,
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 2043419,
-      "percent": 50.5,
+      "percent": 44.5,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
       "bytes": 1056177,
-      "percent": 26.1,
+      "percent": 23.0,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
       "bytes": 383967,
-      "percent": 9.5,
+      "percent": 8.4,
       "color": "#3572A5"
+    },
+    {
+      "name": "QML",
+      "bytes": 312431,
+      "percent": 6.8,
+      "color": "#44a51c"
     },
     {
       "name": "CSS",
       "bytes": 295374,
-      "percent": 7.3,
+      "percent": 6.4,
       "color": "#663399"
     },
     {
       "name": "Svelte",
       "bytes": 152232,
-      "percent": 3.8,
+      "percent": 3.3,
       "color": "#ff3e00"
     },
     {
       "name": "HTML",
       "bytes": 97244,
-      "percent": 2.4,
+      "percent": 2.1,
       "color": "#e34c26"
     },
     {
@@ -69,15 +75,18 @@
       "bytes": 1651,
       "percent": 0.0,
       "color": "#A97BFF"
-    },
-    {
-      "name": "Ruby",
-      "bytes": 1446,
-      "percent": 0.0,
-      "color": "#701516"
     }
   ],
   "public_repositories": [
+    {
+      "name": "wallhub",
+      "description": "WallHub for Omarchy — wallpaper engine with local images/videos, playlists, favorites, schedules, per-monitor pins, GitHub & online sources, and a full settings panel.",
+      "url": "https://github.com/pansiluchethiya/wallhub",
+      "stars": 0,
+      "forks": 0,
+      "language": "QML",
+      "updated_at": "2026-12-25T14:29:59Z"
+    },
     {
       "name": "Bitflix",
       "description": "Bitflix V3 — cinematic streaming frontend (SvelteKit + Hono)",
@@ -161,10 +170,6 @@
     }
   ],
   "recent_activity": [
-    {
-      "date": "2026-11-26",
-      "count": 0
-    },
     {
       "date": "2026-11-27",
       "count": 0
@@ -279,6 +284,10 @@
     },
     {
       "date": "2026-12-25",
+      "count": 27
+    },
+    {
+      "date": "2026-12-26",
       "count": 0
     }
   ]
